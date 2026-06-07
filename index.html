@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="Banco de Pantalla" />
+<meta name="theme-color" content="#FFC233" />
+<title>Banco de Pantalla</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="icon-180.png" />
+<link rel="icon" type="image/png" href="icon-192.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="app">
+    <div class="logo">🪙</div>
+    <div class="titles">
+      <h1>Banco de Pantalla</h1>
+      <div class="sub"><span class="dot" id="liveDot"></span><span id="weekLabel"></span></div>
+    </div>
+    <div class="hbtns">
+      <button class="icon-btn" id="soundBtn" title="Sonido">🔔</button>
+      <button class="icon-btn" id="gearBtn" title="Ajustes">⚙️</button>
+    </div>
+  </header>
+
+  <div class="summary-row" id="summary"></div>
+
+  <div id="actionblock"></div>
+
+  <footer>Toca una acción y elige a quién aplica · guardado en este iPad · copia en ⚙️</footer>
+</div>
+
+<div id="overlay"></div>
+<div id="toast"></div>
+<canvas id="fx"></canvas>
+
+<script src="app.js"></script>
+</body>
+</html>
